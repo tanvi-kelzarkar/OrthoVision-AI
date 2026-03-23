@@ -27,7 +27,7 @@ OrthoVision AI is a computer vision-based application designed to detect bone fr
 
 ## Project Structure
 
-
+```
 OrthoVision-AI/
 │── app.py
 │── requirements.txt
@@ -35,6 +35,7 @@ OrthoVision-AI/
 │── results/
 │── static/
 │── README.md
+```
 
 ## Setup Instructions
 ```bash
